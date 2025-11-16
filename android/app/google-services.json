@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "911195794462",
+    "project_id": "agrilink-89d78",
+    "storage_bucket": "agrilink-89d78.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911195794462:android:ea1c5e178a1c021efe520f",
+        "android_client_info": {
+          "package_name": "com.example.agrilink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXJzHQVN974zLtbIwX_1Hso6VNhtnU8iY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
